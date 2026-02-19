@@ -1,0 +1,73 @@
+base {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body
+{
+  background-color: rgb(238, 226, 170);
+}
+.Navbar
+{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background-color: orange;
+}
+.logo img
+{
+  width: 100px;
+  border-radius: 70px;
+}
+.navlist
+{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+}
+.navlist ul
+{
+  display: flex;
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  list-style: none;
+}
+.navlist li a
+{
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  padding: 13px;
+}
+.btn
+{
+  padding: 10px 20px;
+  background-color: white;
+  color: orange;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.hero
+{
+  border: 1px solid black;
+  padding: 20px, 20px;
+  text-align: center;
+  width: 100%;
+}
+.about
+{display: flex;
+
+}
+.btn-sign-in
+{
+  background-color: white;
+  color: orange;
+  border: none;
+  padding: 20px;
+  border-radius: 70px;
+  cursor: pointer;
+}
